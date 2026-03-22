@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/kp/:path*", "destination": "/api/proxy?_kp=:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
